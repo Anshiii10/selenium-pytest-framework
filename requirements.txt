@@ -1,0 +1,5 @@
+selenium>=4.10.0
+pytest
+webdriver-manager
+allure-pytest
+pytest-html
